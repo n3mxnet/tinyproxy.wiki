@@ -1,3 +1,1 @@
-* spill_da_beans toogle: tells the password to the user 
-* deploy script
-*  
+see also:   https://github.com/tinyproxy/tinyproxy/wiki
