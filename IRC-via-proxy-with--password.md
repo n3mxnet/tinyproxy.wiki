@@ -2,7 +2,7 @@ some IRC clients honour exported environment variables, e.g. Polari works even w
 
     export  http_proxy=http://USERNAME:PASSOWRD@proxy-server.example.com:3128/
     polari
-    unset http_proxy  
+    unset   http_proxy  
     # unset removes the proxy redirection Bash variable for direct connection
 
 will work with the IP hidden by the proxy.
