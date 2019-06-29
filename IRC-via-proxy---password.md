@@ -1,6 +1,6 @@
 some IRC clients honour exported environment variables, e.g. Polari works even with a **passworded** proxy.
 
-    export  http_proxy=http://USERNAME:**PASSOWRD**@proxy-server.example.com:3128/
+    export  http_proxy=http://USERNAME:PASSOWRD@proxy-server.example.com:3128/
     polari
 
 will work with the IP hidden by the proxy.
