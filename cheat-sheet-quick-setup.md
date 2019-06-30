@@ -9,7 +9,7 @@ DisableViaHeader yes
 Allow 127.0.0.1
 
 Allow 222.222.222.222
-###### # put your IP here instead of ...222..  to be able to use the proxy
+###### # put your IP here instead of ...222..  to be able to use the proxy yourself non-locally
 
 Allow allowed_dyn_DNS_here.ddnss.org
 
