@@ -3,7 +3,7 @@ Welcome! Please feel free to edit the wiki and help out our user base with new i
 main Doc page: [tinyproxy](https://github.com/n3mxnet/tinyproxy/wiki/tinyproxy)
 
 ***
-Do you have **more** cheat codes? Join us at
+Do you have or want more info? Join us at
 
 
     irc://#tinyproxy@irc.freenode.net 
