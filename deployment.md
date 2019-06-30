@@ -2,4 +2,4 @@ tinyproxy is easy to deploy: it is just the binary itself named **tinyproxy** , 
      
      /usr/local/etc/tinyproxy/tinyproxy.conf
 
-tinyproxy will tell you upon launch with **tinyproxy -d** where it looks for the conf file if none is present.
+tinyproxy will tell you upon launch with **sudo tinyproxy -d** where it looks for the conf file if none is present.
