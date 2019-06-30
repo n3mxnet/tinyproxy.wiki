@@ -1,4 +1,5 @@
-The config file is not exactly succinct, so here is a **brief** copy + paste example that should give you a working   proxy right away.
+The config file is not exactly succinct, so here is a **brief** copy + paste example that should give you a working   proxy right away which does not log access (controlled via **LogFile** or **Syslog** params)
+   ).
  
 
 ***
