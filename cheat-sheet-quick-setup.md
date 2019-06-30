@@ -17,6 +17,10 @@ Allow allowed_dyn_DNS_here.ddnss.org
 ####### other users will get:   403  Access denied -- The administrator of this proxy has not configured it to service requests from your host.
 
 Port 8080
+#######ConnectPort 443
+#######ConnectPort 9996
+####### With connectport you can allow for example IRC on 9996, without any ConnectPort line, all ports are allowed.
+
 
 #######BasicAuth user222 password222
 
