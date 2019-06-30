@@ -1,4 +1,4 @@
-tinyproxy is easy to deploy: it is just the binary, **tinyproxy** , itself and the **tinyproxy.conf** file say as
+tinyproxy is easy to deploy: it is just the binary, **tinyproxy** , itself and the **tinyproxy.conf** [file](https://github.com/n3mxnet/tinyproxy/wiki/1-cheat-sheet-quick-setup) say as
      
      /usr/local/etc/tinyproxy/tinyproxy.conf
 
