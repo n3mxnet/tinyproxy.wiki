@@ -1,3 +1,1 @@
-* spill_da_beans toogle: tells the password to the user 
-* deploy script
-*  
+Welcome! Please feel free to edit the wiki and help out our user base with new info.
