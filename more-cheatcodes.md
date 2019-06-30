@@ -1,5 +1,3 @@
-about:config?filter=network.proxy.h
+    about:config?filter=network.proxy.h
 
-click [cheatcode](about:config?filter=network.proxy.h)
-
-your current setting in firefox
+ your current setting in firefox to verify or edit
