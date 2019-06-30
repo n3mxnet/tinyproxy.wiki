@@ -9,3 +9,5 @@ While a browser like **firefox** and the IRC app **KDE Konversation** can smooth
 Since the password prompt in firefox sounds rather generic, many users will of course be confused as to which of the thousands of passwords one has to deal with these days is required now - while some password-managers, so-called, even exacerbate the issue further.
 
 ![passwd prompt](https://user-media-prod-cdn.itsre-sumo.mozilla.net/uploads/images/thumbnails/uploads/images/2019-05-27-08-09-18-8da303.png)
+
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/bDXd5ih" data-context="false" ><a href="//imgur.com/a/bDXd5ih"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
