@@ -10,5 +10,5 @@ Since the password prompt in firefox sounds rather generic, many users will of c
 
 ![passwd prompt](https://user-media-prod-cdn.itsre-sumo.mozilla.net/uploads/images/thumbnails/uploads/images/2019-05-27-08-09-18-8da303.png)
 
-![pw](https://imgur.com/a/bDXd5ih)
+![__](https://imgur.com/a/bDXd5ih)
  
