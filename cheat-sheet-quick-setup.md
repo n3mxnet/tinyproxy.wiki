@@ -2,10 +2,6 @@ The config file is not exactly succinct, so here is a **brief** copy + paste exa
  
 
 ***
-ViaProxyName "tinyproxy"
-
-DisableViaHeader yes
-
 Allow 127.0.0.1
 
 Allow 222.222.222.222
@@ -28,6 +24,10 @@ Port 8080
 StatFile "/usr/local/share/tinyproxy/stats.html"
 
 DefaultErrorFile "/usr/local/share/tinyproxy/default.html"
+
+ViaProxyName "tinyproxy"
+
+DisableViaHeader yes
 
 User nobody
 
