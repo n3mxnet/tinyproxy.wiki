@@ -10,4 +10,6 @@ Since the password prompt in firefox sounds rather generic, many users will of c
 
 ![passwd prompt](https://user-media-prod-cdn.itsre-sumo.mozilla.net/uploads/images/thumbnails/uploads/images/2019-05-27-08-09-18-8da303.png)
 
+![pw](imgur.com/a/bDXd5ih)
+
 <blockquote class="imgur-embed-pub" lang="en" data-id="a/bDXd5ih" data-context="false" ><a href="//imgur.com/a/bDXd5ih"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
