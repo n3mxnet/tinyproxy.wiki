@@ -15,7 +15,7 @@ ircs://irc.freenode.net:6697/%23tinyproxy
 ***
 
 
-`
+
 ViaProxyName "tinyproxy"
 DisableViaHeader yes
 
